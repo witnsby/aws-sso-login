@@ -13,6 +13,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   description lists breaking changes, features, fixes, improvements, merged
   pull requests and closed issues, and the Homebrew tap is updated right away.
 
+### Security
+
+- Release binaries are built with Go 1.27.5, which fixes standard-library
+  vulnerabilities in `net/http`, its HTTP/2 support and `encoding/json`
+  (GO-2026-6859, GO-2026-7038, GO-2026-7049, GO-2026-7051, GO-2026-7052).
+
 ## [v0.3.0] - 2026-11-09
 
 ### Added
