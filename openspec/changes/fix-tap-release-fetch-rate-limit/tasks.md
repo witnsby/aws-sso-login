@@ -23,7 +23,7 @@ Code tasks run in `witnsby/homebrew-aws-sso-login` (the tap); this file and the 
 
 ## 4. Verification
 
-- [ ] 4.1 In the tap: `make tests`, `go vet ./...` and `gofmt -l ./src` (no output) pass. In `aws-sso-login`: `make tests`, `go vet ./...`, `gofmt -l ./src` (no output) and `openspec validate fix-tap-release-fetch-rate-limit --strict` pass.
+- [x] 4.1 In the tap: `make tests`, `go vet ./...` and `gofmt -l ./src` (no output) pass. In `aws-sso-login`: `make tests`, `go vet ./...`, `gofmt -l ./src` (no output) and `openspec validate fix-tap-release-fetch-rate-limit --strict` pass.
 
 ## 5. Pull requests
 
