@@ -11,9 +11,9 @@ Code tasks run in `witnsby/homebrew-aws-sso-login` (the tap); this file and the 
 
 ## 2. Report GitHub's reason on failed release requests
 
-- [ ] 2.1 On a status other than 200 and 404, read at most 4 KiB of the body, take the JSON `message` or else the trimmed text, collapse whitespace, cut it to 200 runes, and return `fetch release <name> of <repo>: <status>: <reason>` (without `: <reason>` when it is empty). Keep the 404 message. Verify with `go build ./...`.
-- [ ] 2.2 Add tests: a 403 with `{"message":"API rate limit exceeded for 203.0.113.7."}` yields an error containing `403 Forbidden: API rate limit exceeded`; a 502 with a long HTML body yields a reason of at most 200 runes; the error for a request made with a token does not contain the token; the 404 test still passes. Verify with `make tests`.
-- [ ] 2.3 Commit in the tap: `fix: show GitHub's reason when the release request fails`; then tick 2.1-2.3 here and commit `chore(openspec): mark fix-tap-release-fetch-rate-limit error tasks done` after `openspec validate fix-tap-release-fetch-rate-limit --strict` passes.
+- [x] 2.1 On a status other than 200 and 404, read at most 4 KiB of the body, take the JSON `message` or else the trimmed text, collapse whitespace, cut it to 200 runes, and return `fetch release <name> of <repo>: <status>: <reason>` (without `: <reason>` when it is empty). Keep the 404 message. Verify with `go build ./...`.
+- [x] 2.2 Add tests: a 403 with `{"message":"API rate limit exceeded for 203.0.113.7."}` yields an error containing `403 Forbidden: API rate limit exceeded`; a 502 with a long HTML body yields a reason of at most 200 runes; the error for a request made with a token does not contain the token; the 404 test still passes. Verify with `make tests`.
+- [x] 2.3 Commit in the tap: `fix: show GitHub's reason when the release request fails`; then tick 2.1-2.3 here and commit `chore(openspec): mark fix-tap-release-fetch-rate-limit error tasks done` after `openspec validate fix-tap-release-fetch-rate-limit --strict` passes.
 
 ## 3. Document the token
 
