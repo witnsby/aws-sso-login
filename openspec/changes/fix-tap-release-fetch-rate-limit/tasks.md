@@ -17,9 +17,9 @@ Code tasks run in `witnsby/homebrew-aws-sso-login` (the tap); this file and the 
 
 ## 3. Document the token
 
-- [ ] 3.1 In the tap's `README.md`, next to `make run`, say that `GITHUB_TOKEN` is optional locally, raises the API rate limit (for example `GITHUB_TOKEN=$(gh auth token) make run`), and that a stale value causes `401 Bad credentials`. In the tap's `AGENTS.md`, add to "Updating the Formula" that the API request uses `GITHUB_TOKEN` when set and that CI passes the workflow token. Verify by reading both sections.
-- [ ] 3.2 Confirm no `CHANGELOG.md` entry is needed in `aws-sso-login` (no released binary changes) and that its `README.md` does not describe the tap updater's internals (`grep -n -i 'rate limit\|GITHUB_TOKEN' README.md`).
-- [ ] 3.3 Commit in the tap: `docs: describe GITHUB_TOKEN for the formula updater`; then tick 3.1-3.3 here and commit `chore(openspec): mark fix-tap-release-fetch-rate-limit docs tasks done` after `openspec validate fix-tap-release-fetch-rate-limit --strict` passes.
+- [x] 3.1 In the tap's `README.md`, next to `make run`, say that `GITHUB_TOKEN` is optional locally, raises the API rate limit (for example `GITHUB_TOKEN=$(gh auth token) make run`), and that a stale value causes `401 Bad credentials`. In the tap's `AGENTS.md`, add to "Updating the Formula" that the API request uses `GITHUB_TOKEN` when set and that CI passes the workflow token. Verify by reading both sections.
+- [x] 3.2 Confirm no `CHANGELOG.md` entry is needed in `aws-sso-login` (no released binary changes) and that its `README.md` does not describe the tap updater's internals (`grep -n -i 'rate limit\|GITHUB_TOKEN' README.md`).
+- [x] 3.3 Commit in the tap: `docs: describe GITHUB_TOKEN for the formula updater`; then tick 3.1-3.3 here and commit `chore(openspec): mark fix-tap-release-fetch-rate-limit docs tasks done` after `openspec validate fix-tap-release-fetch-rate-limit --strict` passes.
 
 ## 4. Verification
 
