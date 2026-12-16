@@ -4,10 +4,10 @@ Code tasks run in `witnsby/homebrew-aws-sso-login` (the tap); this file and the 
 
 ## 1. Authenticate the release request
 
-- [ ] 1.1 Change `fetchRelease` to take a `token` argument, build the request with `http.NewRequest`, set `Accept: application/vnd.github+json`, and set `Authorization: Bearer <token>` only when the token is not empty; `run()` passes `os.Getenv("GITHUB_TOKEN")`. Verify with `go build ./...` in the tap.
-- [ ] 1.2 Add tests in `src/main_test.go`: the fake server records `Authorization`; with a token it equals `Bearer <token>`, without one it is empty. Update existing `fetchRelease` calls to pass `""`. Verify with `make tests`.
-- [ ] 1.3 Add `GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}` to the `env` of the Run step in `.github/workflows/publish_release.yml`, keeping `RELEASE_TAG`. Verify the YAML parses (`python3 -c 'import yaml,sys; yaml.safe_load(open(sys.argv[1]))' .github/workflows/publish_release.yml`).
-- [ ] 1.4 Commit in the tap: `fix: authenticate GitHub API requests of the formula updater`; then tick 1.1-1.4 here and commit `chore(openspec): mark fix-tap-release-fetch-rate-limit auth tasks done` after `openspec validate fix-tap-release-fetch-rate-limit --strict` passes.
+- [x] 1.1 Change `fetchRelease` to take a `token` argument, build the request with `http.NewRequest`, set `Accept: application/vnd.github+json`, and set `Authorization: Bearer <token>` only when the token is not empty; `run()` passes `os.Getenv("GITHUB_TOKEN")`. Verify with `go build ./...` in the tap.
+- [x] 1.2 Add tests in `src/main_test.go`: the fake server records `Authorization`; with a token it equals `Bearer <token>`, without one it is empty. Update existing `fetchRelease` calls to pass `""`. Verify with `make tests`.
+- [x] 1.3 Add `GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}` to the `env` of the Run step in `.github/workflows/publish_release.yml`, keeping `RELEASE_TAG`. Verify the YAML parses (`python3 -c 'import yaml,sys; yaml.safe_load(open(sys.argv[1]))' .github/workflows/publish_release.yml`).
+- [x] 1.4 Commit in the tap: `fix: authenticate GitHub API requests of the formula updater`; then tick 1.1-1.4 here and commit `chore(openspec): mark fix-tap-release-fetch-rate-limit auth tasks done` after `openspec validate fix-tap-release-fetch-rate-limit --strict` passes.
 
 ## 2. Report GitHub's reason on failed release requests
 
