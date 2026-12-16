@@ -27,7 +27,7 @@ Code tasks run in `witnsby/homebrew-aws-sso-login` (the tap); this file and the 
 
 ## 5. Pull requests
 
-- [ ] 5.1 Run `openspec validate --all --strict` in `aws-sso-login`, then open a ready-for-review PR in `witnsby/homebrew-aws-sso-login` with the code and docs, and one in `witnsby/aws-sso-login` with this change. Each description links the change id `fix-tap-release-fetch-rate-limit`, names the failing runs 49169129951 and 49444290177, links the other PR, and states that no related issue exists (no `Closes`/`Refs`).
+- [x] 5.1 Run `openspec validate --all --strict` in `aws-sso-login`, then open a ready-for-review PR in `witnsby/homebrew-aws-sso-login` with the code and docs, and one in `witnsby/aws-sso-login` with this change. Each description links the change id `fix-tap-release-fetch-rate-limit`, names the failing runs 49169129951 and 49444290177, links the other PR, and states that no related issue exists (no `Closes`/`Refs`).
 
 ## Workflow follow-up
 
